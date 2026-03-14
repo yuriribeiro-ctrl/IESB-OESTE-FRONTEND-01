@@ -1,0 +1,171 @@
+/* Configurações de Estilo Geral */
+:root {
+    --cor-primaria: #0f172a; /* Azul Marinho Profundo */
+    --cor-secundaria: #3b82f6; /* Azul Vibrante */
+    --cor-neutra: #f8fafc; /* Gelo */
+    --cor-destaque: #ef4444; /* Vermelho Desconto */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-neutra);
+    font-family: 'Open Sans', sans-serif;
+    color: #334155;
+}
+
+h1, h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* --- Header Flexbox --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color: white;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--cor-secundaria);
+}
+
+.cart-container {
+    display: flex;
+    align-items: center;
+    background: #f1f5f9;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.cart-badge {
+    background-color: var(--cor-destaque);
+    color: white;
+    font-size: 0.8rem;
+    padding: 2px 7px;
+    border-radius: 50%;
+    margin-left: 8px;
+}
+
+/* --- Hero Section Flexbox --- */
+.hero {
+    height: 350px;
+    background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), 
+                url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    padding: 0 20px;
+}
+
+/* --- Product Grid Flexbox --- */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os cards pulem de linha */
+    justify-content: center;
+    gap: 30px; /* Espaço entre os cards */
+    padding: 50px 10%;
+}
+
+/* --- Card Interno Flexbox --- */
+.product-card {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column; /* Empilha o conteúdo em coluna */
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product-name {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.new-price {
+    color: var(--cor-destaque);
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.buy-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--cor-secundaria);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.buy-btn:hover {
+    background-color: #2563eb;
+}
+
+/* --- Footer Flexbox --- */
+.main-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 10%;
+    background-color: var(--cor-primaria);
+    color: white;
+    margin-top: 50px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.social-links a:hover {
+    color: white;
+}
